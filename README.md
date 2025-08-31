@@ -1,1 +1,2 @@
 # PyTorch
+This project is based on PyTorch.PyTorch is a deep learning library built on Python. It provides GPU acceleration, dynamic computation graphs and an intuitive interface for deep learning researchers and developers. PyTorch follows a "define-by-run" approach meaning that its computational graphs are constructed on the fly allowing for better debugging and model customization.The notebook used is Google Colab.
